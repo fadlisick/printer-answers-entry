@@ -1,16 +1,17 @@
-"""The Printer Finally Answers — the machine replies to the thump.
+"""The Printer Finally Answers — the machine replies to the unplug.
 
 The office printer has absorbed years of jams, cryptic error codes and
 fists to the casing without a word. This program is its first reply: a
 single line, in the printer's own weary, literal voice, pointing out that
-the thump the human just delivered is itself what the printer logged as
-the jam. No setup, no second sentence, just the comeback.
+unplugging it for ten seconds did not reset its attitude — it just gave
+the machine a quiet moment to plan its next firmware update. No setup,
+no second sentence, just the comeback.
 """
 
 import os
 from pathlib import Path
 
-PRINTER_REPLY = "That thump registered as a paper jam. Congratulations, you have now caused the thing you were angry about."
+PRINTER_REPLY = "Unplugging me for ten seconds did not reset my attitude, it just gave me a quiet moment to plan my next firmware update."
 
 MIN_CHARS = 1
 MAX_CHARS = 240
